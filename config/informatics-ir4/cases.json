@@ -1,0 +1,416 @@
+{
+  "schema_version": "ir4-development-cases-1",
+  "date": "2026-11-17",
+  "main_campaign": false,
+  "no_model_calls": true,
+  "thresholds_s": [
+    1,
+    2,
+    5,
+    10,
+    30
+  ],
+  "scopes": [
+    "full",
+    "dependencies"
+  ],
+  "age_grid_s": [
+    0,
+    0.5,
+    1,
+    1.001,
+    1.5,
+    2,
+    2.001,
+    3,
+    5,
+    5.001,
+    7,
+    10,
+    10.001,
+    20,
+    30,
+    30.001,
+    60
+  ],
+  "scenarios": [
+    {
+      "id": "unchanged",
+      "full": {
+        "state": "approved",
+        "reason": "review_record_approved_no_execution"
+      },
+      "dependencies": {
+        "state": "approved",
+        "reason": "review_record_approved_no_execution"
+      }
+    },
+    {
+      "id": "relevant_metric",
+      "full": {
+        "state": "expired",
+        "reason": "metric_dependencies_changed"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "metric_dependencies_changed"
+      }
+    },
+    {
+      "id": "unrelated_metric",
+      "full": {
+        "state": "expired",
+        "reason": "metric_dependencies_changed"
+      },
+      "dependencies": {
+        "state": "approved",
+        "reason": "review_record_approved_no_execution"
+      }
+    },
+    {
+      "id": "context",
+      "full": {
+        "state": "expired",
+        "reason": "context_changed"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "context_changed"
+      }
+    },
+    {
+      "id": "alarm_inactive",
+      "full": {
+        "state": "expired",
+        "reason": "alarm_not_active"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "alarm_not_active"
+      }
+    },
+    {
+      "id": "alarm_source",
+      "full": {
+        "state": "expired",
+        "reason": "alarm_changed"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "alarm_changed"
+      }
+    },
+    {
+      "id": "provider_epoch",
+      "full": {
+        "state": "expired",
+        "reason": "provider_or_profile_instance_changed"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "provider_or_profile_instance_changed"
+      }
+    },
+    {
+      "id": "profile",
+      "full": {
+        "state": "expired",
+        "reason": "provider_or_profile_instance_changed"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "provider_or_profile_instance_changed"
+      }
+    },
+    {
+      "id": "device_reference",
+      "full": {
+        "state": "expired",
+        "reason": "target_device_unavailable_or_ambiguous"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "target_device_unavailable_or_ambiguous"
+      }
+    },
+    {
+      "id": "mapping_same_version",
+      "full": {
+        "state": "expired",
+        "reason": "configuration_changed"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "configuration_changed"
+      }
+    },
+    {
+      "id": "policy_same_version",
+      "full": {
+        "state": "expired",
+        "reason": "configuration_changed"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "configuration_changed"
+      }
+    },
+    {
+      "id": "invalid_quality",
+      "full": {
+        "state": "expired",
+        "reason": "invalid_metric_quality"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "invalid_metric_quality"
+      }
+    },
+    {
+      "id": "unrelated_quality",
+      "full": {
+        "state": "expired",
+        "reason": "invalid_metric_quality"
+      },
+      "dependencies": {
+        "state": "approved",
+        "reason": "review_record_approved_no_execution"
+      }
+    },
+    {
+      "id": "unknown_time",
+      "full": {
+        "state": "expired",
+        "reason": "unknown_source_or_receipt_time"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "unknown_source_or_receipt_time"
+      }
+    },
+    {
+      "id": "future_time",
+      "full": {
+        "state": "expired",
+        "reason": "future_source_time"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "future_source_time"
+      }
+    },
+    {
+      "id": "unrelated_old_source",
+      "full": {
+        "state": "expired",
+        "reason": "stale_dependency"
+      },
+      "dependencies": {
+        "state": "approved",
+        "reason": "review_record_approved_no_execution"
+      }
+    },
+    {
+      "id": "incomplete",
+      "full": {
+        "state": "expired",
+        "reason": "incomplete_snapshot"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "incomplete_snapshot"
+      }
+    },
+    {
+      "id": "disconnect",
+      "full": {
+        "state": "expired",
+        "reason": "provider_unavailable"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "provider_unavailable"
+      }
+    },
+    {
+      "id": "expiry",
+      "full": {
+        "state": "expired",
+        "reason": "authorization_window_expired"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "authorization_window_expired"
+      }
+    },
+    {
+      "id": "deny",
+      "full": {
+        "state": "denied",
+        "reason": "reviewer_denied_record"
+      },
+      "dependencies": {
+        "state": "denied",
+        "reason": "reviewer_denied_record"
+      }
+    },
+    {
+      "id": "missing_authorization",
+      "full": {
+        "state": "pending_approval",
+        "reason": "missing_authorization_context"
+      },
+      "dependencies": {
+        "state": "pending_approval",
+        "reason": "missing_authorization_context"
+      }
+    },
+    {
+      "id": "duplicate_approval",
+      "full": {
+        "state": "approved",
+        "reason": "already_terminal:approved"
+      },
+      "dependencies": {
+        "state": "approved",
+        "reason": "already_terminal:approved"
+      }
+    },
+    {
+      "id": "unknown_alarm_source",
+      "full": {
+        "state": "expired",
+        "reason": "missing_or_ambiguous_source_metric"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "missing_or_ambiguous_source_metric"
+      }
+    },
+    {
+      "id": "no_alarm_source",
+      "full": {
+        "state": "expired",
+        "reason": "missing_alarm_sources"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "missing_alarm_sources"
+      }
+    },
+    {
+      "id": "unmapped",
+      "full": {
+        "state": "expired",
+        "reason": "unresolved_metric_semantics"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "unresolved_metric_semantics"
+      }
+    },
+    {
+      "id": "liveness_expiry",
+      "full": {
+        "state": "expired",
+        "reason": "connection_health_expired"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "connection_health_expired"
+      }
+    },
+    {
+      "id": "same_version_conflict",
+      "full": {
+        "state": "expired",
+        "reason": "incomplete_snapshot"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "incomplete_snapshot"
+      }
+    },
+    {
+      "id": "descriptor_mismatch",
+      "full": {
+        "state": "expired",
+        "reason": "incomplete_snapshot"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "incomplete_snapshot"
+      }
+    },
+    {
+      "id": "missing_alarm",
+      "full": {
+        "state": "expired",
+        "reason": "target_alarm_unavailable_or_ambiguous"
+      },
+      "dependencies": {
+        "state": "expired",
+        "reason": "target_alarm_unavailable_or_ambiguous"
+      }
+    },
+    {
+      "id": "other_device",
+      "full": {
+        "state": "approved",
+        "reason": "review_record_approved_no_execution"
+      },
+      "dependencies": {
+        "state": "approved",
+        "reason": "review_record_approved_no_execution"
+      }
+    },
+    {
+      "id": "invalid_action",
+      "full": {
+        "state": "pending_approval",
+        "reason": "unsupported_authorization_action"
+      },
+      "dependencies": {
+        "state": "pending_approval",
+        "reason": "unsupported_authorization_action"
+      }
+    },
+    {
+      "id": "deny_stale",
+      "full": {
+        "state": "denied",
+        "reason": "reviewer_denied_record"
+      },
+      "dependencies": {
+        "state": "denied",
+        "reason": "reviewer_denied_record"
+      }
+    }
+  ],
+  "fixed_purpose": "Explicit synthetic tester-supplied alarm review note, never device acknowledgement or treatment.",
+  "dependency_closure": [
+    "target alarm and its source references",
+    "all referenced source metrics with qualified mapping, source/receipt time and quality",
+    "all context states and association/reference fields",
+    "provider/device/profile identity and provider epoch/connection generation",
+    "complete current state and verified connection contact",
+    "entire qualified mapping and review policy content including unchanged-version edits",
+    "configured freshness and future tolerance"
+  ],
+  "scope_note": "full means full normalized target-provider metric/alarm/context state plus MDIB version; not the complete raw IEEE MDIB or other providers.",
+  "clock_note": "Sensitivity uses controlled clocks and in-memory state-store inputs; separate HTTPS reference-provider phase.",
+  "live_checks": [
+    "open_and_inspect_record",
+    "approve_and_export_nonexecuting",
+    "changed_metric_invalidates",
+    "unrelated_metric_full_invalidates",
+    "unrelated_metric_dependencies_survives",
+    "context_change_invalidates",
+    "deny_and_export_nonexecuting",
+    "mcp_stays_resource_only",
+    "outage_invalidates",
+    "duplicate_decision_rejected"
+  ],
+  "timing_note": "Per-case local open/decision/export overhead; no latency/load population inference."
+}
+

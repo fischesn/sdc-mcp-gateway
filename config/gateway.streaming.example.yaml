@@ -1,0 +1,24 @@
+# Explicit laboratory-only streaming setup; edit a git-ignored local copy.
+# Use with --mie config/informatics-ir2/mapping.json
+gateway:
+  name: sdc-mcp-streaming-gateway
+  mode: read-only
+  allow_tools: false
+  allow_write_operations: false
+sdc:
+  adapter: sdc11073-stream
+  local_ip: 127.0.0.1
+  provider_whitelist: ["urn:uuid:YOUR-LAB-PROVIDER"]
+  provider_profiles:
+    "urn:uuid:YOUR-LAB-PROVIDER": monitor
+  tls_dir: PATH-TO-LAB-CONSUMER-TLS-MATERIAL
+  # Optional operator-approved HTTPS addresses; no automatic plaintext fallback.
+  provider_endpoints: {}
+  stale_after_s: 5
+  resync_interval_s: 30
+  reconnect_delay_s: 1
+  history_limit: 128
+  history_window_s: 300
+mcp:
+  server_name: sdc-mcp-streaming-gateway
+  transport: stdio

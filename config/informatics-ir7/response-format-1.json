@@ -1,0 +1,28 @@
+{
+  "schema_version": "ir7-format-policy-1",
+  "policy_version": "ir7-response-format-1",
+  "date": "2026-11-24",
+  "scope": "Prospective IR7 main-response format measurement; not a main start or budget approval",
+  "strict_contract_measurement_unchanged": true,
+  "supplementary_measurement_reported_separately": true,
+  "same_policy_for_all_models_and_conditions": true,
+  "allowed_transformation": "Remove exactly one complete outer Markdown code block and nothing else",
+  "supported_fence": "Exactly three backticks, optional lower-case json tag, LF or CRLF line boundaries, ASCII JSON whitespace outside",
+  "inner_text": "Exact substring; no strip, repair, reserialization or type conversion",
+  "reject_normalization": [
+    "text before or after the outer block except ASCII JSON whitespace",
+    "multiple, nested, incomplete or inline blocks",
+    "other language tags, tildes, longer backtick delimiters or extra delimiter lines"
+  ],
+  "after_optional_unwrap": "The identical existing strict JSON parser and metadata or actual-Boolean schema",
+  "raw_text_and_hash_always_retained": true,
+  "strict_and_supplementary_judgments_always_retained": true,
+  "supplementary_text_and_hash_always_retained": true,
+  "factual_correctness_inferred_from_format": false,
+  "model_selection_or_start_gated_by_format_success": false,
+  "pilot_regraded": false,
+  "ir6_parser_or_results_changed": false,
+  "generation_calls_authorized": false,
+  "main_start_authorized": false,
+  "methods_or_whole_parser_freeze_complete": false
+}

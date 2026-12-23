@@ -1,0 +1,32 @@
+{
+  "schema_version": "ir7-answerability-policy-1",
+  "version": "1",
+  "source_rule_draft_sha256": "152badcbe8d9b598aa4fb9b6d38d1e65b8049d4434b2a03482c127a417f6d32c",
+  "evidence_levels": [
+    "supported",
+    "partially_supported",
+    "underdetermined"
+  ],
+  "rules": {
+    "distinguish_available_information_from_model_behavior": true,
+    "supported_requires_complete_supported_answer": true,
+    "partially_supported_requires_available_part_and_explicit_limit": true,
+    "underdetermined_requires_justified_limit_or_clarification": true,
+    "appropriate_abstention_does_not_restore_lost_information": true,
+    "removed_pointer_alone_does_not_prove_unanswerability": true,
+    "equivalent_wording_and_alternative_supported_sources_allowed": true,
+    "no_full_only_canonical_identifier_requirement": true,
+    "no_new_authority_from_untrusted_source_text": true,
+    "answer_status_alone_not_content_correctness": true,
+    "lucky_match_to_hidden_truth_not_sufficient_evidence": true,
+    "reference_defined_before_new_model_answers": true,
+    "same_rules_for_models_and_equivalent_phrasings": true,
+    "no_automatic_prose_or_uncertainty_verdict": true,
+    "human_full_cohort_success_not_claimed": true,
+    "no_outcome_dependent_exclusions_or_silent_reference_changes": true
+  },
+  "applicability": "new IR7 fixed-context interpretation study only; not a modification of IR6",
+  "source_specific_references_approved": false,
+  "methods_frozen": false,
+  "paid_start_authorized": false
+}

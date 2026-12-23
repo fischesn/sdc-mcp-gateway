@@ -1,0 +1,274 @@
+{
+  "schema_version": "ir2-concept-catalogue-1",
+  "created_on": "2026-11-16",
+  "scope": "Synthetic declared profile classes; 24 coded concepts, not 24 independent devices or clinically validated measurements.",
+  "coding_system_note": "BICEPS MDC OID is explicit; cited FHIR lists use urn:iso:std:iso:11073:10101. Unit choices are declared UCUM fixture representations.",
+  "concepts": [
+    {
+      "profile": "monitor",
+      "code": "147842",
+      "reference_id": "MDC_ECG_HEART_RATE",
+      "expected_semantic_name": "heart_rate",
+      "unit": "/min",
+      "value": 72,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "monitor",
+      "code": "150456",
+      "reference_id": "MDC_PULS_OXIM_SAT_O2",
+      "expected_semantic_name": "spo2",
+      "unit": "%",
+      "value": 98,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "monitor",
+      "code": "151562",
+      "reference_id": "MDC_RESP_RATE",
+      "expected_semantic_name": "respiratory_rate",
+      "unit": "/min",
+      "value": 16,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "monitor",
+      "code": "150364",
+      "reference_id": "MDC_TEMP_BODY",
+      "expected_semantic_name": "body_temperature",
+      "unit": "Cel",
+      "value": 36.7,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "monitor",
+      "code": "149530",
+      "reference_id": "MDC_PULS_OXIM_PULS_RATE",
+      "expected_semantic_name": "oximeter_pulse_rate",
+      "unit": "/min",
+      "value": 73,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "monitor",
+      "code": "150448",
+      "reference_id": "MDC_PULS_OXIM_PERF_REL",
+      "expected_semantic_name": "relative_perfusion",
+      "unit": "%",
+      "value": 2.5,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "haemodynamics",
+      "code": "150033",
+      "reference_id": "MDC_PRESS_BLD_ART_SYS",
+      "expected_semantic_name": "arterial_systolic_pressure",
+      "unit": "mm[Hg]",
+      "value": 120,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "haemodynamics",
+      "code": "150034",
+      "reference_id": "MDC_PRESS_BLD_ART_DIA",
+      "expected_semantic_name": "arterial_diastolic_pressure",
+      "unit": "mm[Hg]",
+      "value": 75,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "haemodynamics",
+      "code": "150035",
+      "reference_id": "MDC_PRESS_BLD_ART_MEAN",
+      "expected_semantic_name": "arterial_mean_pressure",
+      "unit": "mm[Hg]",
+      "value": 90,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "haemodynamics",
+      "code": "150087",
+      "reference_id": "MDC_PRESS_BLD_VEN_CENT_MEAN",
+      "expected_semantic_name": "central_venous_mean_pressure",
+      "unit": "mm[Hg]",
+      "value": 8,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "haemodynamics",
+      "code": "150276",
+      "reference_id": "MDC_OUTPUT_CARD",
+      "expected_semantic_name": "cardiac_output",
+      "unit": "L/min",
+      "value": 5.1,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "haemodynamics",
+      "code": "150404",
+      "reference_id": "MDC_VOL_BLD_STROKE",
+      "expected_semantic_name": "stroke_volume",
+      "unit": "mL",
+      "value": 70,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "ventilation",
+      "code": "151586",
+      "reference_id": "MDC_VENT_RESP_RATE",
+      "expected_semantic_name": "ventilation_rate",
+      "unit": "/min",
+      "value": 14,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html"
+    },
+    {
+      "profile": "ventilation",
+      "code": "151792",
+      "reference_id": "MDC_PRESS_AWAY",
+      "expected_semantic_name": "airway_pressure",
+      "unit": "cm[H2O]",
+      "value": 18,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html"
+    },
+    {
+      "profile": "ventilation",
+      "code": "151868",
+      "reference_id": "MDC_VOL_AWAY_TIDAL",
+      "expected_semantic_name": "tidal_volume",
+      "unit": "mL",
+      "value": 450,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html"
+    },
+    {
+      "profile": "ventilation",
+      "code": "151880",
+      "reference_id": "MDC_VOL_MINUTE_AWAY",
+      "expected_semantic_name": "minute_volume",
+      "unit": "L/min",
+      "value": 6.3,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html"
+    },
+    {
+      "profile": "ventilation",
+      "code": "151708",
+      "reference_id": "MDC_CONC_AWAY_CO2_ET",
+      "expected_semantic_name": "end_tidal_co2_pressure",
+      "unit": "mm[Hg]",
+      "value": 35,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html"
+    },
+    {
+      "profile": "ventilation",
+      "code": "151716",
+      "reference_id": "MDC_CONC_AWAY_CO2_INSP",
+      "expected_semantic_name": "inspired_co2_pressure",
+      "unit": "mm[Hg]",
+      "value": 1,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html"
+    },
+    {
+      "profile": "thermometry",
+      "code": "150352",
+      "reference_id": "MDC_TEMP_ART",
+      "expected_semantic_name": "arterial_temperature",
+      "unit": "Cel",
+      "value": 37,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "thermometry",
+      "code": "150356",
+      "reference_id": "MDC_TEMP_AWAY",
+      "expected_semantic_name": "airway_temperature",
+      "unit": "Cel",
+      "value": 34,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "thermometry",
+      "code": "150368",
+      "reference_id": "MDC_TEMP_CORE",
+      "expected_semantic_name": "core_temperature",
+      "unit": "Cel",
+      "value": 37.1,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "thermometry",
+      "code": "150372",
+      "reference_id": "MDC_TEMP_ESOPH",
+      "expected_semantic_name": "oesophageal_temperature",
+      "unit": "Cel",
+      "value": 36.9,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "thermometry",
+      "code": "150388",
+      "reference_id": "MDC_TEMP_SKIN",
+      "expected_semantic_name": "skin_temperature",
+      "unit": "Cel",
+      "value": 33,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    },
+    {
+      "profile": "thermometry",
+      "code": "150392",
+      "reference_id": "MDC_TEMP_TYMP",
+      "expected_semantic_name": "tympanic_temperature",
+      "unit": "Cel",
+      "value": 36.8,
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "source_url": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html"
+    }
+  ],
+  "clinical_author_review": "pending_before_main_campaign"
+}
+

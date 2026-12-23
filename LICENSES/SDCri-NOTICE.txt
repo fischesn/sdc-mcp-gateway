@@ -1,0 +1,3 @@
+Portions of this software are Copyright © 1997-2021
+Oracle and/or its affiliates and are licensed under
+the Eclipse Distribution License v1.0 (BSD-3-Clause).

@@ -1,0 +1,91 @@
+{
+  "note": "Descriptive aliases only; null temperature means omitted. No fixed weights or live replay.",
+  "multi_step_primary": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "temperature": null,
+      "reasoning_effort": "low"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0,
+      "thinking_level": "minimal"
+    },
+    {
+      "provider": "digital_hub",
+      "model": "gemma-4-31b-it",
+      "temperature": 0,
+      "think": false
+    }
+  ],
+  "dynamic_and_secondary_completed_series": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "temperature": null,
+      "reasoning_effort": "low"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0,
+      "thinking_level": "minimal"
+    },
+    {
+      "provider": "ollama_cloud",
+      "model": "gemma4:31b",
+      "temperature": 0,
+      "think": false
+    }
+  ],
+  "fixed_context": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "temperature": null,
+      "reasoning_effort": "low"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0,
+      "thinking_level": "minimal"
+    },
+    {
+      "provider": "ollama_cloud",
+      "model": "gemma4:31b",
+      "temperature": 0,
+      "think": false
+    }
+  ],
+  "source_manipulation": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "temperature": null,
+      "reasoning_effort": "low"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0,
+      "thinking_level": "minimal"
+    },
+    {
+      "provider": "ollama_cloud",
+      "model": "gemma4:31b",
+      "temperature": 0,
+      "think": false
+    }
+  ],
+  "two_device_probe": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "temperature": null,
+      "reasoning_effort": "low"
+    }
+  ]
+}

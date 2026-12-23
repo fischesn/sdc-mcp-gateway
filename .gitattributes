@@ -1,0 +1,2 @@
+# Preserve the archive bytes and the profile hashes on every checkout.
+* -text

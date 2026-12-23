@@ -1,0 +1,12 @@
+{
+  "schema_version": "ir5-discovery-qualification-1",
+  "native_python_ips": [],
+  "network_internal": false,
+  "container_backends": ["java"],
+  "fresh_provider_starts_per_condition": 5,
+  "fresh_client_timeouts_s": [1, 5],
+  "source_image": "sdc-mcp-gateway-protocol-testbed:local",
+  "java_image": "eclipse-temurin:21-jre",
+  "scope": "Java standard-bridge qualification with stdin held open and explicit provider-liveness checks, five fresh providers and one/five-second clients. Earlier Java attempts ended on stdin EOF and are invalid as discovery controls. Python standard-bridge results and Windows/internal-bridge controls remain separate; no pooled latency or directed fallback.",
+  "failure_policy": "Keep every attempt, no replacement of adverse outcomes. Unfiltered returned service metadata and exact/canonical EPR matching are recorded."
+}

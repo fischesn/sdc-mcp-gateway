@@ -1,0 +1,16 @@
+{
+  "schema_version": "ir5-review-overhead-plan-1",
+  "providers": [1, 25],
+  "metrics_per_provider": 11,
+  "scopes": ["full", "dependencies"],
+  "background_readers": [0, 4],
+  "background_think_s": 0.001,
+  "independent_process_restarts": 5,
+  "paths": ["unchanged", "relevant_changed", "unrelated_changed"],
+  "warmup_cycles_per_path": 3,
+  "measured_cycles_per_path": 20,
+  "random_seed": 20261118,
+  "p99_minimum_n": 1000,
+  "scope": "Actual host-local review lifecycle and streaming resource-builder APIs over a controlled 11-metric-per-provider state store. Background readers do not use MCP transport. No provider network or clinical/human approval latency is measured.",
+  "failure_policy": "Retain failed/interrupted cells, stop after interruption; never replace an ordinary adverse timing or correctness outcome. New source series, never pool with the complete read-load matrix."
+}

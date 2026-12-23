@@ -1,0 +1,51 @@
+{
+  "schema_version": "ir2-negative-cases-1",
+  "cases": [
+    {
+      "id": "unknown_code",
+      "handle": "m.0",
+      "expected_state": "unmapped",
+      "expected_semantic_name": null
+    },
+    {
+      "id": "namespace_collision",
+      "handle": "m.1",
+      "expected_state": "unmapped",
+      "expected_semantic_name": null
+    },
+    {
+      "id": "vendor_extension",
+      "handle": "m.2",
+      "expected_state": "unmapped",
+      "expected_semantic_name": null
+    },
+    {
+      "id": "incompatible_unit",
+      "handle": "m.3",
+      "expected_state": "conflicting",
+      "expected_semantic_name": null
+    },
+    {
+      "id": "unit_namespace_collision",
+      "handle": "m.4",
+      "expected_state": "conflicting",
+      "expected_semantic_name": null
+    },
+    {
+      "id": "unsupported_waveform",
+      "handle": "m.5",
+      "expected_state": "unsupported",
+      "expected_semantic_name": null
+    }
+  ],
+  "additional_unit_tests": [
+    "missing_source_unit",
+    "missing_unit_namespace",
+    "scoped_handle_conflict",
+    "provider_profile_mismatch",
+    "version_mismatch",
+    "duplicate_mapping_entries",
+    "explicit_unit_alias_no_conversion"
+  ]
+}
+

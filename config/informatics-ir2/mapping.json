@@ -1,0 +1,498 @@
+{
+  "schema_version": "1.1",
+  "version": "1.1.0",
+  "description": "IR2 qualified simulation mapping; legacy 1.0 files remain unchanged.",
+  "provenance": {
+    "source": "Informatics revision IR2",
+    "basis": [
+      "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html",
+      "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html",
+      "Explicitly declared synthetic UCUM units and test profiles"
+    ],
+    "scope": "Software reference profiles only; no clinical or universal semantic interoperability claim.",
+    "license": "MIT"
+  },
+  "mappings": [
+    {
+      "code": "147842",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "heart_rate",
+      "label": "heart rate",
+      "unit": "/min",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of heart rate.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_ECG_HEART_RATE",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-monitor",
+          "profile_id": "monitor",
+          "handle": "bound.147842"
+        }
+      ]
+    },
+    {
+      "code": "150456",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "spo2",
+      "label": "spo2",
+      "unit": "%",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of spo2.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_PULS_OXIM_SAT_O2",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-monitor",
+          "profile_id": "monitor",
+          "handle": "bound.150456"
+        }
+      ]
+    },
+    {
+      "code": "151562",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "respiratory_rate",
+      "label": "respiratory rate",
+      "unit": "/min",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of respiratory rate.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_RESP_RATE",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-monitor",
+          "profile_id": "monitor",
+          "handle": "bound.151562"
+        }
+      ]
+    },
+    {
+      "code": "150364",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "body_temperature",
+      "label": "body temperature",
+      "unit": "Cel",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of body temperature.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_TEMP_BODY",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-monitor",
+          "profile_id": "monitor",
+          "handle": "bound.150364"
+        }
+      ]
+    },
+    {
+      "code": "149530",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "oximeter_pulse_rate",
+      "label": "oximeter pulse rate",
+      "unit": "/min",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of oximeter pulse rate.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_PULS_OXIM_PULS_RATE",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-monitor",
+          "profile_id": "monitor",
+          "handle": "bound.149530"
+        }
+      ]
+    },
+    {
+      "code": "150448",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "relative_perfusion",
+      "label": "relative perfusion",
+      "unit": "%",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of relative perfusion.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_PULS_OXIM_PERF_REL",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-monitor",
+          "profile_id": "monitor",
+          "handle": "bound.150448"
+        }
+      ]
+    },
+    {
+      "code": "150033",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "arterial_systolic_pressure",
+      "label": "arterial systolic pressure",
+      "unit": "mm[Hg]",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of arterial systolic pressure.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_PRESS_BLD_ART_SYS",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-haemodynamics",
+          "profile_id": "haemodynamics",
+          "handle": "bound.150033"
+        }
+      ]
+    },
+    {
+      "code": "150034",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "arterial_diastolic_pressure",
+      "label": "arterial diastolic pressure",
+      "unit": "mm[Hg]",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of arterial diastolic pressure.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_PRESS_BLD_ART_DIA",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-haemodynamics",
+          "profile_id": "haemodynamics",
+          "handle": "bound.150034"
+        }
+      ]
+    },
+    {
+      "code": "150035",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "arterial_mean_pressure",
+      "label": "arterial mean pressure",
+      "unit": "mm[Hg]",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of arterial mean pressure.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_PRESS_BLD_ART_MEAN",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-haemodynamics",
+          "profile_id": "haemodynamics",
+          "handle": "bound.150035"
+        }
+      ]
+    },
+    {
+      "code": "150087",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "central_venous_mean_pressure",
+      "label": "central venous mean pressure",
+      "unit": "mm[Hg]",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of central venous mean pressure.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_PRESS_BLD_VEN_CENT_MEAN",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-haemodynamics",
+          "profile_id": "haemodynamics",
+          "handle": "bound.150087"
+        }
+      ]
+    },
+    {
+      "code": "150276",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "cardiac_output",
+      "label": "cardiac output",
+      "unit": "L/min",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of cardiac output.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_OUTPUT_CARD",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-haemodynamics",
+          "profile_id": "haemodynamics",
+          "handle": "bound.150276"
+        }
+      ]
+    },
+    {
+      "code": "150404",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "stroke_volume",
+      "label": "stroke volume",
+      "unit": "mL",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of stroke volume.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_VOL_BLD_STROKE",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-haemodynamics",
+          "profile_id": "haemodynamics",
+          "handle": "bound.150404"
+        }
+      ]
+    },
+    {
+      "code": "151586",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "ventilation_rate",
+      "label": "ventilation rate",
+      "unit": "/min",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of ventilation rate.",
+      "provenance": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html#MDC_VENT_RESP_RATE",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-ventilation",
+          "profile_id": "ventilation",
+          "handle": "bound.151586"
+        }
+      ]
+    },
+    {
+      "code": "151792",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "airway_pressure",
+      "label": "airway pressure",
+      "unit": "cm[H2O]",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of airway pressure.",
+      "provenance": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html#MDC_PRESS_AWAY",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-ventilation",
+          "profile_id": "ventilation",
+          "handle": "bound.151792"
+        }
+      ]
+    },
+    {
+      "code": "151868",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "tidal_volume",
+      "label": "tidal volume",
+      "unit": "mL",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of tidal volume.",
+      "provenance": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html#MDC_VOL_AWAY_TIDAL",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-ventilation",
+          "profile_id": "ventilation",
+          "handle": "bound.151868"
+        }
+      ]
+    },
+    {
+      "code": "151880",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "minute_volume",
+      "label": "minute volume",
+      "unit": "L/min",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of minute volume.",
+      "provenance": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html#MDC_VOL_MINUTE_AWAY",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-ventilation",
+          "profile_id": "ventilation",
+          "handle": "bound.151880"
+        }
+      ]
+    },
+    {
+      "code": "151708",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "end_tidal_co2_pressure",
+      "label": "end tidal co2 pressure",
+      "unit": "mm[Hg]",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of end tidal co2 pressure.",
+      "provenance": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html#MDC_CONC_AWAY_CO2_ET",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-ventilation",
+          "profile_id": "ventilation",
+          "handle": "bound.151708"
+        }
+      ]
+    },
+    {
+      "code": "151716",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "inspired_co2_pressure",
+      "label": "inspired co2 pressure",
+      "unit": "mm[Hg]",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of inspired co2 pressure.",
+      "provenance": "https://www.hl7.org/fhir/uv/phd/STU2/en/ValueSet-MDCnotObject.html#MDC_CONC_AWAY_CO2_INSP",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-ventilation",
+          "profile_id": "ventilation",
+          "handle": "bound.151716"
+        }
+      ]
+    },
+    {
+      "code": "150352",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "arterial_temperature",
+      "label": "arterial temperature",
+      "unit": "Cel",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of arterial temperature.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_TEMP_ART",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-thermometry",
+          "profile_id": "thermometry",
+          "handle": "bound.150352"
+        }
+      ]
+    },
+    {
+      "code": "150356",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "airway_temperature",
+      "label": "airway temperature",
+      "unit": "Cel",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of airway temperature.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_TEMP_AWAY",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-thermometry",
+          "profile_id": "thermometry",
+          "handle": "bound.150356"
+        }
+      ]
+    },
+    {
+      "code": "150368",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "core_temperature",
+      "label": "core temperature",
+      "unit": "Cel",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of core temperature.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_TEMP_CORE",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-thermometry",
+          "profile_id": "thermometry",
+          "handle": "bound.150368"
+        }
+      ]
+    },
+    {
+      "code": "150372",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "oesophageal_temperature",
+      "label": "oesophageal temperature",
+      "unit": "Cel",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of oesophageal temperature.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_TEMP_ESOPH",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-thermometry",
+          "profile_id": "thermometry",
+          "handle": "bound.150372"
+        }
+      ]
+    },
+    {
+      "code": "150388",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "skin_temperature",
+      "label": "skin temperature",
+      "unit": "Cel",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of skin temperature.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_TEMP_SKIN",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-thermometry",
+          "profile_id": "thermometry",
+          "handle": "bound.150388"
+        }
+      ]
+    },
+    {
+      "code": "150392",
+      "coding_system": "urn:oid:1.2.840.10004.1.1.1.0.0.1",
+      "semantic_name": "tympanic_temperature",
+      "label": "tympanic temperature",
+      "unit": "Cel",
+      "unit_coding_system": "http://unitsofmeasure.org",
+      "access": "read-only",
+      "safety_class": "informational",
+      "requires_human_approval": false,
+      "description": "Synthetic observation of tympanic temperature.",
+      "provenance": "https://www.hl7.org/fhir/R4B/valueset-devicemetric-type.html#MDC_TEMP_TYMP",
+      "handle_bindings": [
+        {
+          "provider_id": "urn:uuid:ir2-thermometry",
+          "profile_id": "thermometry",
+          "handle": "bound.150392"
+        }
+      ]
+    }
+  ]
+}
+

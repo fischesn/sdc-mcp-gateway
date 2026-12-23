@@ -1,0 +1,126 @@
+{
+  "schema_version": "ir3-development-cases-1",
+  "date": "2026-11-17",
+  "main_campaign": false,
+  "no_llm_calls": true,
+  "physical_devices": false,
+  "python_checks": [
+    {
+      "id": "https_subscriptions_established",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "qualified_initial_state",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "metric_report_to_resource",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "alert_report_to_resource",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "context_replacement_report_to_resource",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "alarm_source_relation_preserved",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "duplicate_report_not_reapplied",
+      "layer": "gateway_after_validated_soap",
+      "expected": "pass"
+    },
+    {
+      "id": "reordered_old_state_cannot_rollback",
+      "layer": "gateway_after_validated_soap",
+      "expected": "pass"
+    },
+    {
+      "id": "missing_report_recovers_by_full_read",
+      "layer": "gateway_after_validated_soap",
+      "expected": "pass"
+    },
+    {
+      "id": "delayed_receipt_remains_old",
+      "layer": "gateway_after_validated_soap",
+      "expected": "pass"
+    },
+    {
+      "id": "future_source_timestamp_invalid",
+      "layer": "provider_source_clock",
+      "expected": "pass"
+    },
+    {
+      "id": "heartbeat_does_not_refresh_measurement_age",
+      "layer": "actual_wire_and_elapsed_time",
+      "expected": "pass"
+    },
+    {
+      "id": "separate_metric_alert_updates_observed",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "real_https_subscription_outage_visible",
+      "layer": "actual_provider_service_outage",
+      "expected": "pass"
+    },
+    {
+      "id": "automatic_reconnect_resynchronizes_new_epoch",
+      "layer": "actual_provider_service_restart",
+      "expected": "pass"
+    },
+    {
+      "id": "reports_resume_after_reconnect",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "bounded_versioned_history_available",
+      "layer": "resource_projection",
+      "expected": "pass"
+    },
+    {
+      "id": "three_actual_report_families_received",
+      "layer": "actual_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "real_mcp_resource_update",
+      "layer": "actual_stdio_mcp",
+      "expected": "pass"
+    }
+  ],
+  "optional_java_checks": [
+    {
+      "id": "independent_java_metric_and_alert_reports",
+      "layer": "actual_independent_stack_wire",
+      "expected": "pass"
+    },
+    {
+      "id": "qualified_java_heart_rate_updates",
+      "layer": "declared_one_concept_overlay",
+      "expected": "pass"
+    }
+  ],
+  "settings": {
+    "stale_after_s": 0.7,
+    "resync_interval_s": 1,
+    "reconnect_delay_s": 0.2,
+    "delayed_delivery_s": 0.9,
+    "source_future_offset_s": 60,
+    "history_limit": 128
+  },
+  "source_clock_assumption": "Provider and gateway UTC clocks within configured tolerance; receipt age uses monotonic clock.",
+  "scope": "Technical development evidence, not an independent clinical sample, reliability estimate or LLM benchmark."
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<msg:GetMdibResponse xmlns:msg="http://standards.ieee.org/downloads/11073/11073-10207-2017/message"
+ xmlns:pm="http://standards.ieee.org/downloads/11073/11073-10207-2017/participant"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SequenceId="urn:ir2:haemodynamics:a" MdibVersion="1">
+ <msg:Mdib SequenceId="urn:ir2:haemodynamics:a" MdibVersion="1">
+  <pm:MdDescription DescriptionVersion="0">
+   <pm:Mds Handle="mds0" DescriptorVersion="0" SafetyClassification="MedA">
+    <pm:Type Code="haemodynamics" CodingSystem="urn:sdc-mcp-gateway:synthetic-profile"/>
+    <pm:AlertSystem Handle="asy.mds0" DescriptorVersion="0" SafetyClassification="MedA" SelfCheckPeriod="PT5S">
+     <pm:AlertCondition Handle="ac0.mds0" DescriptorVersion="0" SafetyClassification="MedA" Kind="Phy" Priority="Me" xsi:type="pm:AlertConditionDescriptor">
+      <pm:Type Code="synthetic-condition" CodingSystem="urn:sdc-mcp-gateway:synthetic-alarm"/><pm:Source>m.0</pm:Source>
+     </pm:AlertCondition>
+    </pm:AlertSystem>
+    <pm:SystemContext Handle="SC.mds0" DescriptorVersion="0"><pm:LocationContext Handle="LC.mds0" DescriptorVersion="0"/></pm:SystemContext>
+    <pm:Vmd Handle="vmd0" DescriptorVersion="0" SafetyClassification="MedA">
+     <pm:Channel Handle="ch0" DescriptorVersion="0" SafetyClassification="MedA">
+      <pm:Metric Handle="m.0" DescriptorVersion="0" xsi:type="pm:NumericMetricDescriptor" SafetyClassification="MedA" MetricCategory="Msrmt" MetricAvailability="Cont" Resolution="0.01">
+       <pm:Type Code="150033" CodingSystem="urn:oid:1.2.840.10004.1.1.1.0.0.1"/><pm:Unit Code="mm[Hg]" CodingSystem="http://unitsofmeasure.org"/>
+      </pm:Metric>
+      <pm:Metric Handle="m.1" DescriptorVersion="0" xsi:type="pm:NumericMetricDescriptor" SafetyClassification="MedA" MetricCategory="Msrmt" MetricAvailability="Cont" Resolution="0.01">
+       <pm:Type Code="150034" CodingSystem="urn:oid:1.2.840.10004.1.1.1.0.0.1"/><pm:Unit Code="mm[Hg]" CodingSystem="http://unitsofmeasure.org"/>
+      </pm:Metric>
+      <pm:Metric Handle="m.2" DescriptorVersion="0" xsi:type="pm:NumericMetricDescriptor" SafetyClassification="MedA" MetricCategory="Msrmt" MetricAvailability="Cont" Resolution="0.01">
+       <pm:Type Code="150035" CodingSystem="urn:oid:1.2.840.10004.1.1.1.0.0.1"/><pm:Unit Code="mm[Hg]" CodingSystem="http://unitsofmeasure.org"/>
+      </pm:Metric>
+      <pm:Metric Handle="m.3" DescriptorVersion="0" xsi:type="pm:NumericMetricDescriptor" SafetyClassification="MedA" MetricCategory="Msrmt" MetricAvailability="Cont" Resolution="0.01">
+       <pm:Type Code="150087" CodingSystem="urn:oid:1.2.840.10004.1.1.1.0.0.1"/><pm:Unit Code="mm[Hg]" CodingSystem="http://unitsofmeasure.org"/>
+      </pm:Metric>
+      <pm:Metric Handle="m.4" DescriptorVersion="0" xsi:type="pm:NumericMetricDescriptor" SafetyClassification="MedA" MetricCategory="Msrmt" MetricAvailability="Cont" Resolution="0.01">
+       <pm:Type Code="150276" CodingSystem="urn:oid:1.2.840.10004.1.1.1.0.0.1"/><pm:Unit Code="L/min" CodingSystem="http://unitsofmeasure.org"/>
+      </pm:Metric>
+      <pm:Metric Handle="m.5" DescriptorVersion="0" xsi:type="pm:NumericMetricDescriptor" SafetyClassification="MedA" MetricCategory="Msrmt" MetricAvailability="Cont" Resolution="0.01">
+       <pm:Type Code="150404" CodingSystem="urn:oid:1.2.840.10004.1.1.1.0.0.1"/><pm:Unit Code="mL" CodingSystem="http://unitsofmeasure.org"/>
+      </pm:Metric>
+     </pm:Channel>
+    </pm:Vmd>
+   </pm:Mds>
+  </pm:MdDescription>
+  <pm:MdState StateVersion="1">
+   <pm:State xsi:type="pm:MdsState" DescriptorHandle="mds0" DescriptorVersion="0" StateVersion="0" OperatingMode="Nml"/>
+   <pm:State xsi:type="pm:AlertSystemState" DescriptorHandle="asy.mds0" DescriptorVersion="0" StateVersion="0" ActivationState="On"/>
+   <pm:State xsi:type="pm:AlertConditionState" DescriptorHandle="ac0.mds0" DescriptorVersion="0" StateVersion="0" ActivationState="On" Presence="true"/>
+   <pm:State xsi:type="pm:SystemContextState" DescriptorHandle="SC.mds0" DescriptorVersion="0" StateVersion="0"/>
+   <pm:State xsi:type="pm:LocationContextState" DescriptorHandle="LC.mds0" Handle="location-state" DescriptorVersion="0" StateVersion="0" ContextAssociation="No"/>
+   <pm:State xsi:type="pm:VmdState" DescriptorHandle="vmd0" DescriptorVersion="0" StateVersion="0"/>
+   <pm:State xsi:type="pm:ChannelState" DescriptorHandle="ch0" DescriptorVersion="0" StateVersion="0"/>
+   <pm:State xsi:type="pm:NumericMetricState" DescriptorHandle="m.0" DescriptorVersion="0" StateVersion="0">
+    <pm:MetricValue Value="120" DeterminationTime="1794787200000"><pm:MetricQuality Validity="Vld"/></pm:MetricValue>
+   </pm:State>
+   <pm:State xsi:type="pm:NumericMetricState" DescriptorHandle="m.1" DescriptorVersion="0" StateVersion="0">
+    <pm:MetricValue Value="75" DeterminationTime="1794787200000"><pm:MetricQuality Validity="Vld"/></pm:MetricValue>
+   </pm:State>
+   <pm:State xsi:type="pm:NumericMetricState" DescriptorHandle="m.2" DescriptorVersion="0" StateVersion="0">
+    <pm:MetricValue Value="90" DeterminationTime="1794787200000"><pm:MetricQuality Validity="Vld"/></pm:MetricValue>
+   </pm:State>
+   <pm:State xsi:type="pm:NumericMetricState" DescriptorHandle="m.3" DescriptorVersion="0" StateVersion="0">
+    <pm:MetricValue Value="8" DeterminationTime="1794787200000"><pm:MetricQuality Validity="Vld"/></pm:MetricValue>
+   </pm:State>
+   <pm:State xsi:type="pm:NumericMetricState" DescriptorHandle="m.4" DescriptorVersion="0" StateVersion="0">
+    <pm:MetricValue Value="5.1" DeterminationTime="1794787200000"><pm:MetricQuality Validity="Vld"/></pm:MetricValue>
+   </pm:State>
+   <pm:State xsi:type="pm:NumericMetricState" DescriptorHandle="m.5" DescriptorVersion="0" StateVersion="0">
+    <pm:MetricValue Value="70" DeterminationTime="1794787200000"><pm:MetricQuality Validity="Vld"/></pm:MetricValue>
+   </pm:State>
+  </pm:MdState>
+ </msg:Mdib>
+</msg:GetMdibResponse>
+

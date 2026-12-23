@@ -1,0 +1,49 @@
+{
+  "schema_version": "ir5-performance-plan-1",
+  "date": "2026-11-17",
+  "main_llm_campaign": false,
+  "model_calls": 0,
+  "backends": [
+    "python",
+    "java"
+  ],
+  "providers": [
+    1,
+    5,
+    10,
+    25
+  ],
+  "readers": [
+    1,
+    4,
+    16
+  ],
+  "independent_restarts": 5,
+  "warmup_s": 10,
+  "measurement_s": 60,
+  "report_interval_s": 1,
+  "session": "one real MCP stdio session with closed-loop concurrent resource reads",
+  "gateway_instances_per_run": 1,
+  "primary_resource": "state",
+  "resource_schedule": "round-robin across declared provider identities",
+  "random_seed": 20261117,
+  "p99_minimum_observations": 1000,
+  "request_timeout_s": 10,
+  "gateway_startup_timeout_s": 120,
+  "source_profile": "reference-mdib.xml: same declared original Java example overlay, 11 metric states with one qualified heart-rate code",
+  "source_deployment": {
+    "python": "one process hosting N distinct SDC providers",
+    "java": "N unmodified SDCri 7.0.0 JVM processes, Xms32m Xmx256m"
+  },
+  "gateway_endpoint_mode": "explicit directed HTTPS; separate real WS-Discovery preflight per run is reported, not hidden",
+  "stages_note": "Opt-in process-local wrappers of actual methods; original installed SDK files unchanged. Nested intervals overlap and must not be summed.",
+  "propagation_note": "Receive callback to cache apply uses gateway monotonic time. Source-to-first-polled-MCP observation uses same-host UTC and is not pure network latency. Left-censored versions are counted separately.",
+  "process_metrics": "Windows GetProcessTimes/GetProcessMemoryInfo, one-second sampling; gateway/providers/client separate; CPU percent relative to one logical core.",
+  "independent_run_unit": "fresh provider and gateway processes and epochs; individual reads/updates are correlated observations",
+  "interruption_policy": "Detect system sleep using sleep-inclusive uptime versus working-state interrupt time. Interrupted/incomplete attempts retained but excluded from performance comparison and repeated on explicit resume. Stop campaign after suspend; no automatic endless continuation.",
+  "failure_policy": "Protocol/startup/capacity failures retained; no retry solely for bad performance. Completed runs checkpointed and verified before skipping on resume.",
+  "pilot_policy": "Separate short development runs, never pooled into final cells.",
+  "main_run_gate": "Both stack single-provider and 25-provider pilots, unit/static checks, source freeze; user authorized full two-stack matrix.",
+  "window_note": "User provides approximately 90 minutes from 2026-11-17 07:30:39 UTC; stop new launches with reserve, main script hard deadline 08:55:39 UTC this session."
+}
+
